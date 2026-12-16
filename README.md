@@ -81,7 +81,7 @@ The number of moves grows as `2^n - 1`. At the default speed of one move per sec
 
 ## HTML5 Version
 
-Open [Hanoi Towers in your browser](https://nanamitm.github.io/Hanoi-Towers/).
+Open [Hanoi Towers in your browser](https://nanaka5437.github.io/Hanoi-Towers/).
 
 The standalone HTML5 version in `web/` provides 1–16 disks, forward/back controls,
 autoplay (50 ms–5 s per move), loop playback, a seekable timeline, fullscreen,
